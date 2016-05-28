@@ -1,7 +1,6 @@
 * [Backends](Backends)
 
   - [VolatileBackend](#volatilebackend)
-
   - [FileSystemBackends](#filesystem-backends)
 
 * [FileSystemTextBackend](#filesystemtextbackend)
