@@ -1,6 +1,6 @@
-## BaseBackend
+## Common
 
-Defines the common interface for backends. The interface is generally a subset of the Python dict interface, plus *load* and *dump* methods which follow the json interface.
+All backends inhereit from BaseBackend, which defines the common interface for backends. The interface is generally a subset of the Python dict interface, plus *load* and *dump* methods which follow the json interface.
 
 * *len(backend)* - the number of items in the backend
 * *backend.keys()* - the set of keys in the backend
