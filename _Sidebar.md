@@ -1,4 +1,4 @@
-* [Backends](Backends)
+[Backends](Backends)
   - [VolatileBackend](#volatilebackend)
 
   - [FileSystemBackends](#filesystem-backends)
@@ -9,4 +9,4 @@
     - [S3JsonBacked](#s3jsonbackend)
     - [S3RawBackend](#s3rawbackend)
 
-* [Caches](caches)
+[Caches](caches)
